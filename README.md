@@ -1,111 +1,76 @@
 ✈️ Airport Management System
 
-An Airport Management System built to streamline and automate key airport operations, such as flight scheduling, passenger management, staff assignments, and ticketing. This project demonstrates modern web application development principles including CRUD operations, authentication, and role-based access control.
+The Airport Management System is a web-based application built using React, JavaScript, HTML, and CSS to efficiently manage airport operations such as flight schedules, passenger data, ticket booking, and staff information.
+It provides an intuitive user interface and dynamic features for both administrators and staff.
 
 🚀 Features
 
-🛫 Flight Management – Add, update, view, and delete flight details.
+🛫 Flight Management – Add, update, and remove flight information
 
-👥 Passenger Management – Manage passenger records and booking information.
+👨‍✈️ Staff Management – Manage staff details and assign them to flights
 
-💼 Staff Management – Assign pilots, crew, and ground staff to flights.
+🎫 Ticket Booking – Book, cancel, and view flight tickets
 
-🎫 Ticket Booking System – Handle reservations and cancellations.
+👥 Passenger Management – Maintain passenger records and travel history
 
-🔐 Authentication & Authorization – Login system using JWT with role-based access (Admin, Staff, Passenger).
+🔍 Search & Filter – Easily search and filter flights or passengers
 
-📊 Dashboard – Overview of flights, passengers, and operational stats.
-
-🌐 Responsive UI – Works seamlessly across devices using Angular / Bootstrap / Tailwind (depending on your stack).
+🌐 Responsive UI – Fully responsive design for desktop and mobile devices
 
 🧰 Tech Stack
-Category	Technology Used
-Frontend	Angular / React (choose accordingly)
-Backend	Node.js + Express.js
-Database	MongoDB / MySQL
-Authentication	JSON Web Token (JWT)
+Category	Technology
+Frontend	React.js
+Styling	HTML5, CSS3
+Programming Language	JavaScript (ES6)
+State Management	React Hooks / Context API
 Version Control	Git & GitHub
-Styling	CSS / Bootstrap / Tailwind CSS
 ⚙️ Installation & Setup
 
-To set up the project locally, follow these steps:
+To run this project locally:
 
 # Clone the repository
 git clone https://github.com/anjum-begum/airport-management.git
 
-# Navigate to project folder
+# Navigate into the project folder
 cd airport-management
 
 # Install dependencies
 npm install
 
-# Run the application
+# Start the development server
 npm start
 
 
-If this is an Angular project:
+Once started, open your browser and visit:
 
-# For Angular projects
-npm install
-ng serve
-
-
-Then open your browser and go to:
-
-http://localhost:4200
+http://localhost:3000
 
 🧑‍💻 Usage
 
-Login as Admin or Staff using valid credentials.
+Admin can manage flights, passengers, and staff information.
 
-Admin can manage flights, passengers, and staff details.
+Staff can view flight details and assigned duties.
 
-Staff can view assigned flights and update schedules.
+Passengers can book and view tickets.
 
-Passengers can book or cancel tickets through the UI.
-
-🔒 Authentication (JWT)
-
-Each user (Admin, Staff, Passenger) logs in with credentials.
-
-Backend generates a JWT token stored in the client-side (localStorage/sessionStorage).
-
-API routes are protected using token-based authentication middleware.
+The system dynamically updates flight and passenger data using React components.
 
 🏗️ Folder Structure
 airport-management/
-├── src/
-│   ├── app/
-│   │   ├── components/
-│   │   ├── services/
-│   │   ├── models/
-│   │   ├── guards/
-│   │   ├── interceptors/
-│   │   └── app.module.ts
+├── public/
+│   ├── index.html
 │   └── assets/
+├── src/
+│   ├── components/
+│   │   ├── FlightList.js
+│   │   ├── PassengerList.js
+│   │   ├── BookingForm.js
+│   │   ├── StaffList.js
+│   │   └── Navbar.js
+│   ├── App.js
+│   ├── index.js
+│   ├── App.css
+│   └── styles/
+│       └── components.css
 ├── package.json
-├── README.md
-└── angular.json / server.js
-
-📸 Screenshots (Optional)
-
-Add screenshots of your login page, dashboard, and management panels here once available.
-
-🤝 Contributing
-
-Contributions are always welcome!
-To contribute:
-
-Fork the repository
-
-Create a new branch (git checkout -b feature-name)
-
-Commit changes (git commit -m "Added new feature")
-
-Push to your branch (git push origin feature-name)
-
-Open a Pull Request
-
-🧾 License
-
-This project is licensed under the MIT License – feel free to use and modify it.
+└── README.md
